@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cadence | Kanban Workspace",
+  title: "Cadences | Kanban Workspace",
   description: "Single-board Kanban workspace with five flexible stages and day/night themes.",
 };
 
